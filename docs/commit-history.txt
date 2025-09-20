@@ -1,4 +1,6 @@
-* 409703e (HEAD -> working_branch, origin/working_branch) Updated the write up document.
+* 6896253 (HEAD -> working_branch, origin/working_branch) Updated the write up document.
+* c15b631 A4: add commit history
+* 409703e Updated the write up document.
 * dcdb1be A4: Add commit history file for submission
 * 7362179 C4: Add explanatory comments & README for running/demo
 * 80dcce0 C2–C3: Cart refactor to Iterator; removed Singleton
