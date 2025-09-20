@@ -1,4 +1,6 @@
-* 7362179 (HEAD -> working_branch, origin/working_branch) C4: Add explanatory comments & README for running/demo
+* 409703e (HEAD -> working_branch, origin/working_branch) Updated the write up document.
+* dcdb1be A4: Add commit history file for submission
+* 7362179 C4: Add explanatory comments & README for running/demo
 * 80dcce0 C2–C3: Cart refactor to Iterator; removed Singleton
 * da50bf2 C2–C3: Inventory refactor to Repository (storage decoupled)
 * 706a520 C2–C3: Payment refactor to Strategy (registry-based selection)
