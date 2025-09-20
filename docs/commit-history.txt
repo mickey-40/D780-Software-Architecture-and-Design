@@ -1,0 +1,6 @@
+* 7362179 (HEAD -> working_branch, origin/working_branch) C4: Add explanatory comments & README for running/demo
+* 80dcce0 C2–C3: Cart refactor to Iterator; removed Singleton
+* da50bf2 C2–C3: Inventory refactor to Repository (storage decoupled)
+* 706a520 C2–C3: Payment refactor to Strategy (registry-based selection)
+* 5ad3d13 Docs: Task 1 write-up (A–E, Python; UML as Mermaid)
+* e11b88c (origin/main, origin/HEAD, main) Update file README.md
