@@ -1,0 +1,12 @@
+* 0f02127 (HEAD -> task2-microservices, origin/task2-microservices) C3: microservices + orchestrator + README
+* 7728a28 (origin/working_branch, working_branch) A4: add commit history
+* 6896253 Updated the write up document.
+* c15b631 A4: add commit history
+* 409703e Updated the write up document.
+* dcdb1be A4: Add commit history file for submission
+* 7362179 C4: Add explanatory comments & README for running/demo
+* 80dcce0 C2–C3: Cart refactor to Iterator; removed Singleton
+* da50bf2 C2–C3: Inventory refactor to Repository (storage decoupled)
+* 706a520 C2–C3: Payment refactor to Strategy (registry-based selection)
+* 5ad3d13 Docs: Task 1 write-up (A–E, Python; UML as Mermaid)
+* e11b88c (origin/main, origin/HEAD, main) Update file README.md
